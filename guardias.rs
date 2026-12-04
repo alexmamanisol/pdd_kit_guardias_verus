@@ -44,7 +44,7 @@ pub fn validar_nuevo_turno(agenda: &Vec<Turno>, nuevo: Turno) -> (ok: bool)
     {
         let t_existente = &agenda[idx];
         if t_existente.ingeniero_id == nuevo.ingeniero_id {
-            if !(t_existente.fin + 11 <= nuevo.inicio || nuevo.fin + 12 <= t_existente.inicio) {
+            if !(t_existente.fin + 12 <= nuevo.inicio || nuevo.fin + 12 <= t_existente.inicio) {
                 return false;
             }
         }
